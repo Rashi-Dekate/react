@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* 🔥 REQUIRED for dark mode in Tailwind v4 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* optional but recommended */
+:root {
+  color-scheme: light dark;
+}
